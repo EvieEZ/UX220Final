@@ -2,13 +2,29 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playwrite+NZ+Guides&display=swap" rel="stylesheet" />
     <style>
+        input::placeholder {
+            color: #999;
+            opacity: 1;
+        }
+
+        #answer {
+            color: red;
+            font-size: 2em;
+            font-family: "Dancing Script", cursive;
+        }
     </style>
+    <title>Question 2</title>
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
+    <input placeholder="ask me anything" /><br />
     <x-magic />
     <script>
         class Magic8Ball extends HTMLElement{
@@ -23,7 +39,7 @@
                     const answer = document.querySelector("#answer");
                     const aAnswers=["yes", "definitely", "no"];
                     const nAnswer = Math.floor(Math.random() * aAnswers.length);
-                    answer.innerHTML = aAnswers[nAnswer];
+                    answer.textContent = aAnswers[nAnswer];
                 })
             }
         }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Question 1</title>
+</head>
+
+<body>
+    <header>
+        <h1>Post action attribute</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>http://localhost:3002/send/</h2>
+            <p>
+                This form wouldn't work on github pages since its action attribute points to localhost. 
+                GitHub Pages only hosts the static page; it doesn't run a server on localhost to handle the request.
+            </p>
+        </section>
+
+        <section>
+            <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+            <p>
+                This form can work from a GitHub Pages site because it links to an external server. Since GitHub Pages is a static hosting service, it can make requests to external servers, 
+                the form submission will be sent to the Heroku server as long as it is online and able to take submissions.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Evelyn Kulas</p>
+    </footer>
+</body>
+
+</html>
